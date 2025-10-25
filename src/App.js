@@ -13,8 +13,8 @@ function App() {
         const res = await axios.get(`https://api.aladhan.com/v1/timingsByCity?city=${city}&country=Egypt`)
         setpord(res.data.data.timings)
         settDte(res.data.data.date.gregorian.date)
-        console.log(res.data)
-        console.log(res.data.data.timings)
+        // console.log(res.data)
+        // console.log(res.data.data.timings)
       }
       catch(error){
         seterror("no data")
