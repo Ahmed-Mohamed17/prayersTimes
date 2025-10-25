@@ -1,38 +1,151 @@
-.App {
-  text-align: center;
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  direction: rtl;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+section {
+  background-image: url(./images/GettyImages-56077869.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0%;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  justify-content: center;  
+}
+section .contianer {
+  width: 40%;
+  height: fit-content;
+  margin:  auto;
+  background-color: #332a224e;
+  border-radius: 20px;
+  padding: 0 25px;
+  backdrop-filter: blur(10px);
+  border:  1 solid #d7d7d74e ;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+section .contianer div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 10px 25px;
+
+  height: 23%;
+  border-bottom: 1px solid #d7d7d74e;
+}
+section .contianer div:first-child div:first-child {
+
+  height: 90%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+    border: none;
+}
+section .contianer div:first-child div:first-child select {
+  width: 150px;
+  height: 40px;
+  font-size: 20px;
+  text-align: center;
+  border-radius: 10px;
+  background-color: #a54f3a ;
+  color: white;
+  outline: none;
+}
+section .contianer div:first-child div:last-child p {
+  line-height: 50px;
+  font-size: 20px;
+}
+section .contianer div:last-child {
+  margin: 25px 0;
+}
+section .contianer div:last-child div {
+  width: 100%;
+  background-color: #c0583e75;
+  margin: 25px auto;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+section .contianer div:last-child div p {
+  font-size: 29px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------- Responsive Styles --------- */
+
+/* للهواتف الصغيرة (أقل من 600px) */
+@media (max-width: 600px) {
+  section .contianer {
+    width: 90%;
+    padding: 15px;
   }
-  to {
-    transform: rotate(360deg);
+  
+  section .contianer div:first-child {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+  
+  section .contianer div:first-child div {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+  
+  section .contianer div:first-child div:first-child select {
+    width: 100%;
+    font-size: 18px;
+    height: 40px;
+  }
+  
+  section .contianer div:first-child div:last-child {
+    margin: 10px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+  }
+  section .contianer div:first-child div:last-child p {
+    font-size: 18px;
+    line-height: 1.2;
+        text-align: center;
+
+  }
+  
+  section .contianer div:last-child div {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  section .contianer div:last-child div p {
+    font-size: 22px;
+  }
+}
+
+/* للأجهزة المتوسطة (بين 601px و 900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+  section .contianer {
+    width: 70%;
+  }
+  
+  section .contianer div:last-child div p {
+    font-size: 25px;
   }
 }
